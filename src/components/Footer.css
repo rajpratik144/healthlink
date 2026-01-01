@@ -1,0 +1,47 @@
+.site-footer {
+  background-color: #0d1f3c; /* Darker tone */
+  padding: 28px 20px;
+  color: #adbac8;
+  font-family: 'Montserrat', 'Segoe UI', sans-serif;
+  font-size: 0.9em;
+  margin-top: 60px;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-logo h2 {
+  color: #fff;
+  margin: 0;
+  font-weight: 700;
+}
+
+.footer-nav {
+  display: flex;
+  gap: 32px;
+}
+
+.footer-nav a {
+  color: #adbac8;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.footer-nav a:hover {
+  color: #4e76c9;
+}
+
+.footer-copy {
+  flex-basis: 100%;
+  text-align: center;
+  margin-top: 18px;
+  color: #8f9bb3;
+}

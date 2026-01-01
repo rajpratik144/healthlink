@@ -1,0 +1,109 @@
+.registration-wrapper {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 24px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.registration-wrapper h2 {
+  text-align: center;
+  color: #154360;
+  margin-bottom: 24px;
+  font-weight: 700;
+}
+
+form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #1a5276;
+  margin-top: 15px;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="tel"],
+form input[type="password"],
+form input[type="date"],
+form input[type="number"],
+form textarea,
+form select {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 1em;
+  border: 1.5px solid #a9cce3;
+  border-radius: 6px;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease;
+  resize: vertical;
+}
+
+form input[type="text"]:focus,
+form input[type="email"]:focus,
+form input[type="tel"]:focus,
+form input[type="password"]:focus,
+form input[type="date"]:focus,
+form input[type="number"]:focus,
+form textarea:focus,
+form select:focus {
+  border-color: #2874a6;
+  outline: none;
+}
+select {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 1em;
+  border: 1.5px solid #a9cce3;
+  border-radius: 6px;
+  background-color: white;
+  color: #333;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease;
+  appearance: none; 
+  -webkit-appearance: none;
+  /* -moz-appearance: none; */
+  cursor: pointer;
+}
+
+select:focus {
+  border-color: #2874a6;
+  outline: none;
+}
+
+form textarea {
+  min-height: 80px;
+}
+
+form input[type="checkbox"] {
+  margin-right: 8px;
+  transform: scale(1.1);
+}
+
+form div > label {
+  display: inline-flex;
+  align-items: center;
+  margin-right: 20px;
+  font-weight: 500;
+  color: #2874a6;
+  margin-top: 8px;
+}
+
+form button[type="submit"] {
+  margin-top: 25px;
+  width: 100%;
+  background-color: #2874a6;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-size: 1.1em;
+  padding: 12px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+form button[type="submit"]:hover {
+  background-color: #1b4f72;
+}
